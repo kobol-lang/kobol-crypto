@@ -1,4 +1,14 @@
+<p align="center">
+  <a href="https://kobol-lang.org/">
+    <img src="https://raw.githubusercontent.com/kobol-lang/kobol/main/assets/logo.svg" alt="Kobol logo" width="96">
+    <br>
+    <img src="https://raw.githubusercontent.com/kobol-lang/kobol/main/assets/wordmark.svg" alt="Kobol" width="240">
+  </a>
+</p>
+
 # kobol-crypto
+
+**Official Kobol capability** — part of the [Kobol language](https://github.com/kobol-lang/kobol) and the [Kobol project](https://kobol-lang.org/).
 
 Provider-neutral cryptography contracts and post-quantum-capable adapters for
 Kobol.
@@ -90,12 +100,14 @@ authenticated key version.
 .\gradlew.bat clean build verifyBytecode --console=plain
 ```
 
-## Maven coordinates
+## Maven Central
 
-```text
-org.kobol-lang.crypto:kobol-crypto-core
-org.kobol-lang.crypto:kobol-crypto-pqc-bc
-```
+Version `0.1.7` is published on Maven Central.
+The core coordinate is
+`org.kobol-lang.crypto:kobol-crypto-core:0.1.7`.
+The Bouncy Castle adapter is
+`org.kobol-lang.crypto:kobol-crypto-pqc-bc:0.1.7`.
+Release tags publish through `.github/workflows/publish-central.yml`.
 
 Provider implementations remain behind the `HybridCipher` contract. Do not
 depend on Bouncy Castle types from Kobol application code.
